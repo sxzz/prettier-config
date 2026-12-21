@@ -54,7 +54,7 @@
     "@prettier/plugin-yuku": "^0.0.4"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.9.2",
+    "@sxzz/eslint-config": "^9.0.0",
     "@types/node": "^26.6.6",
     "bumpp": "^12.3.0",
     "eslint": "^10.14.0",
